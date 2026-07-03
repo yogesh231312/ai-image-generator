@@ -1,0 +1,17 @@
+# Block node_modules globally
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Block Build files
+dist/
+dist-ssr/
+
+# Block Secrets/Env Files
+.env
+server/.env
+client/.env
+
+# Logs
+*.log
+logs/
